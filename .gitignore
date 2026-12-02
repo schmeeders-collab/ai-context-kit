@@ -1,0 +1,11 @@
+
+# ai_context spine: personal agent settings stay local, shared settings are committed
+/.claude/settings.local.json
+/.claude/launch.json
+/.agents/
+/.codex-remote-attachments/
+
+# Python
+/.venv/
+__pycache__/
+.pytest_cache/
